@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Struktur Organisasi Kelas XI MIPA 1</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts: Plus Jakarta Sans -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #8A9A86; /* Sage Green / Eucalyptus Base */
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(255, 255, 255, 0.25) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(61, 79, 58, 0.15) 0px, transparent 50%);
+            color: #2D3728;
+        }
+        
+        /* Glassmorphism Effect - Light Sage Theme */
+        .glass-card {
+            background: rgba(255, 255, 255, 0.45);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.6);
+            box-shadow: 0 8px 32px 0 rgba(45, 55, 40, 0.08);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        
+        .glass-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.65);
+            border-color: rgba(255, 255, 255, 0.9);
+            box-shadow: 0 12px 30px -5px rgba(45, 55, 40, 0.15);
+        }
+
+        /* Connecting Lines for Tree Hierarchy */
+        .tree-line-v {
+            width: 2px;
+            background: linear-gradient(180deg, #3D4F3A 0%, rgba(61, 79, 58, 0.2) 100%);
+        }
+    </style>
+</head>
+<body class="min-h-screen pb-20">
+
+    <!-- Header Section -->
+    <header class="text-center pt-12 pb-8 px-4">
+        <span class="px-4 py-1.5 rounded-full text-xs font-semibold uppercase tracking-wider bg-white/50 text-[#2D3728] border border-white/60 mb-4 inline-block shadow-sm">
+            Official Class Architecture
+        </span>
+        <h1 class="text-4xl md:text-5xl font-extrabold text-[#1F271B] tracking-tight mb-2">
+            STRUKTUR ORGANISASI KELAS 
+        </h1>
+        <p class="text-[#3D4F3A] font-medium text-sm md:text-base">Tahun Ajaran 2026/2027 • Kelas XI - 3 Future CodersSSSSssssss</p>
+    </header>
+
+    <!-- Main Container -->
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- ================= LEVEL 1: WALI KELAS ================= -->
+        <section class="flex flex-col items-center mb-8">
+            <div class="glass-card w-full max-w-sm rounded-2xl p-6 text-center relative overflow-hidden group">
+                <div class="absolute top-0 left-0 w-full h-1.5 bg-[#3D4F3A]"></div>
+                <div class="relative w-28 h-28 mx-auto mb-4 rounded-full p-1 bg-gradient-to-r from-[#5C6E58] to-[#3D4F3A] shadow-md">
+                    <img src="foto/walikelas.png" 
+                         onerror="this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=300'"
+                         alt="Wali Kelas" 
+                         class="w-full h-full object-cover rounded-full border-2 border-white">
+                </div>
+                <span class="inline-block px-3 py-1 rounded-md text-xs font-bold bg-[#3D4F3A] text-white mb-2 shadow-sm">
+                    <i class="fa-solid fa-graduation-cap mr-1"></i> WALI KELAS
+                </span>
+                <h3 class="text-xl font-bold text-[#1F271B]">Imroatul Mufida, SPd., Gr.</h3>
+                <p class="text-[#4A5A46] text-xs font-medium mt-1">NIP. 20000609 202521 2 047</p>
+            </div>
+            <div class="tree-line-v h-10 my-1"></div>
+        </section>
+
+
+        <!-- ================= LEVEL 2: KETUA & WAKIL ================= -->
+        <section class="flex flex-col items-center mb-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-12 w-full max-w-2xl">
+                
+                <!-- Ketua Kelas (Absen 24) -->
+                <div class="glass-card rounded-2xl p-5 text-center relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-[#4A5A46]"></div>
+                    <div class="relative w-24 h-24 mx-auto mb-3 rounded-full p-1 bg-[#4A5A46]/30">
+                        <img src="foto/ketuakelas.jpg" 
+                             onerror="this.src='https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&q=80&w=300'"
+                             alt="Ketua Kelas" class="w-full h-full object-cover rounded-full border border-white">
+                    </div>
+                    <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-[#3D4F3A]/15 text-[#2D3728]">
+                        KETUA KELAS
+                    </span>
+                    <h4 class="text-lg font-bold text-[#1F271B] mt-2">MUHAMMAD ELVAN ALINSKIE</h4>
+                    <p class="text-[#4A5A46] text-xs italic">"Memimpin dengan aksi"</p>
+                </div>
+
+                <!-- Wakil Ketua Kelas (Absen 4) -->
+                <div class="glass-card rounded-2xl p-5 text-center relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-full h-1 bg-[#4A5A46]"></div>
+                    <div class="relative w-24 h-24 mx-auto mb-3 rounded-full p-1 bg-[#4A5A46]/30">
+                        <img src="foto/10.jpg" 
+                             onerror="this.src='https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=300'"
+                             alt="Wakil Ketua Kelas" class="w-full h-full object-cover rounded-full border border-white">
+                    </div>
+                    <span class="px-2.5 py-0.5 rounded text-xs font-bold bg-[#3D4F3A]/15 text-[#2D3728]">
+                        WAKIL KETUA
+                    </span>
+                    <h4 class="text-lg font-bold text-[#1F271B] mt-2">AURA LYLA KHASIH</h4>
+                    <p class="text-[#4A5A46] text-xs italic">"Kolaborasi & Harmoni"</p>
+                </div>
+
+            </div>
+            <div class="tree-line-v h-10 my-1"></div>
+        </section>
+
+
+        <!-- ================= LEVEL 3: SEKRETARIS & BENDAHARA ================= -->
+        <section class="mb-16">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto">
+                
+                <!-- Sekretaris 1 (Absen 30) -->
+                <div class="glass-card rounded-xl p-4 text-center">
+                    <img src="foto/30.jpg" 
+                         onerror="this.src='https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&q=80&w=200'"
+                         class="w-16 h-16 rounded-full mx-auto mb-2 object-cover border-2 border-white shadow-sm">
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-white/60 text-[#2D3728]">SEKRETARIS 1</span>
+                    <h5 class="font-bold text-xs text-[#1F271B] mt-1 uppercase">RISNA YANTI</h5>
+                </div>
+
+                <!-- Sekretaris 2 (Absen 33) -->
+                <div class="glass-card rounded-xl p-4 text-center">
+                    <img src="foto/33.jpg" 
+                         onerror="this.src='https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&q=80&w=200'"
+                         class="w-16 h-16 rounded-full mx-auto mb-2 object-cover border-2 border-white shadow-sm">
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-white/60 text-[#2D3728]">SEKRETARIS 2</span>
+                    <h5 class="font-bold text-xs text-[#1F271B] mt-1 uppercase">YUANITA MARSYA AFRIZA</h5>
+                </div>
+
+                <!-- Bendahara 1 (Absen 5) -->
+                <div class="glass-card rounded-xl p-4 text-center">
+                    <img src="foto/5.jpg" 
+                         onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=200'"
+                         class="w-16 h-16 rounded-full mx-auto mb-2 object-cover border-2 border-white shadow-sm">
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-white/60 text-[#2D3728]">BENDAHARA 1</span>
+                    <h5 class="font-bold text-xs text-[#1F271B] mt-1 uppercase">AMELIA RENATA</h5>
+                </div>
+
+                <!-- Bendahara 2 (Absen 16) -->
+                <div class="glass-card rounded-xl p-4 text-center">
+                    <img src="foto/16.jpg" 
+                         onerror="this.src='https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&q=80&w=200'"
+                         class="w-16 h-16 rounded-full mx-auto mb-2 object-cover border-2 border-white shadow-sm">
+                    <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-white/60 text-[#2D3728]">BENDAHARA 2</span>
+                    <h5 class="font-bold text-xs text-[#1F271B] mt-1 uppercase">EKA MAULIDINA NING TIYAS</h5>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Divider Section -->
+        <div class="relative flex py-5 items-center my-10">
+            <div class="flex-grow border-t border-[#3D4F3A]/20"></div>
+            <span class="flex-shrink mx-4 text-[#2D3728] text-xs font-bold tracking-widest uppercase bg-white/40 px-3 py-1 rounded-full border border-white/50">
+                <i class="fa-solid fa-users mr-1.5"></i> Daftar Anggota Kelas (33 Murid)
+            </span>
+            <div class="flex-grow border-t border-[#3D4F3A]/20"></div>
+        </div>
+
+        <!-- Filter / Search Bar untuk Murid -->
+        <div class="max-w-md mx-auto mb-8">
+            <div class="relative">
+                <i class="fa-solid fa-magnifying-glass absolute left-4 top-1/2 transform -translate-y-1/2 text-[#4A5A46]"></i>
+                <input type="text" id="searchInput" onkeyup="filterStudents()" 
+                       placeholder="Cari nama murid atau nomor absen..." 
+                       class="w-full pl-11 pr-4 py-2.5 rounded-xl bg-white/50 border border-white/80 text-[#1F271B] placeholder-[#4A5A46]/70 focus:outline-none focus:bg-white/80 focus:ring-2 focus:ring-[#3D4F3A]/40 text-sm transition shadow-sm">
+            </div>
+        </div>
+
+        <!-- ================= LEVEL 4: GRID 33 MURID ================= -->
+        <section>
+            <div id="studentGrid" class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-4">
+                <!-- Data murid di-render otomatis oleh JavaScript dibawah -->
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="mt-20 text-center text-xs text-[#3D4F3A] font-medium">
+        <p>© 2026 Crafted with Excellence • XI - 3 Future Coders</p>
+    </footer>
+
+    <!-- JavaScript logic -->
+    <script>
+        // Array 33 Nama Murid Terurut Sesuai Alfabet
+        const rawStudentNames = [
+            "ABIE KHOIRFAHRIZKI",
+            "ACHMAD DANI PRATAMA",
+            "ADITYA DIANDRA PRATAMA",
+            "ALEXHA DIAH NATASYA",
+            "AMELIA RENATA",
+            "ANANDYA RAMA PRADITA YUGA",
+            "ANGELA TRISNA ANDIN",
+            "ARSHAVIN RAFAEL RAKE",
+            "AULIA DWI OKTAVIA",
+            "AURA LYLA KHASIH",
+            "AYU INDRI ASMAUL KUSNA",
+            "BERLIANA VIRNIE INDRIANTI",
+            "BERYL ALI NANDANA",
+            "CHELSI LIA SIVANA PUTRI",
+            "DINA EKA SAFIRA",
+            "EKA MAULIDINA NING TIYAS",
+            "FEBRIAN SHOLAHUDDIN BAIHAQQY",
+            "GILANG SURYA SAPUTRA",
+            "HAICHAL YOUFUZ HARYO SYASONGKO",
+            "HAYKAL FASYA FAJRI SUWADI",
+            "KENZIE ARDHANI WIBOWO",
+            "KRISTIANO",
+            "MOURENO YEHESKIEL FANGIDAE",
+            "MUHAMMAD ELVAN ALINSKIE",
+            "NOER AINI RAMADHANI",
+            "PUTRI AINNAMA KUNTUM",
+            "PUTRI AYU DEWI LESTARI",
+            "RAFAEL MAUK",
+            "RIFKI ADIT TRIANSYAH",
+            "RISNA YANTI",
+            "SILVIA NUR AINI",
+            "VONNA NUR KUMALA DEWI",
+            "YUANITA MARSYA AFRIZA"
+        ];
+
+        // Otomatis membuat lokasi foto berdasarkan angka index (1.jpg - 33.jpg)
+        const students = rawStudentNames.map((nama, index) => {
+            const no = index + 1;
+            return {
+                nomor: no,
+                nama: nama,
+                // Mencari file foto di folder 'foto/' dengan nama '1.jpg', '2.jpg', ..., '33.jpg'
+                foto: `foto/${no}.jpg`,
+                // Gambar cadangan otomatis jika file foto belum ada di folder
+                fallback: `https://api.dicebear.com/7.x/avataaars/svg?seed=Student${no}&backgroundColor=e1e8df,c8d6c5`
+            };
+        });
+
+        // Function Render Grid Murid dengan Foto
+        function renderStudents(data) {
+            const grid = document.getElementById('studentGrid');
+            grid.innerHTML = '';
+
+            data.forEach(student => {
+                const card = `
+                    <div class="student-card glass-card rounded-xl p-3 text-center flex flex-col items-center group justify-between">
+                        <!-- Badge Nomor Absen -->
+                        <span class="text-[9px] font-bold text-[#3D4F3A] bg-white/60 px-2 py-0.5 rounded-full mb-2 border border-white/80">
+                            Absen #${student.nomor < 10 ? '0' + student.nomor : student.nomor}
+                        </span>
+                        
+                        <!-- Foto Murid (Mengambil dari foto/1.jpg s/d foto/33.jpg) -->
+                        <div class="relative w-16 h-16 rounded-full mb-2 overflow-hidden bg-white/40 p-0.5 border-2 border-white shadow-sm group-hover:scale-105 transition duration-300">
+                            <img src="${student.foto}" 
+                                 onerror="this.onerror=null; this.src='${student.fallback}';" 
+                                 alt="${student.nama}" 
+                                 class="w-full h-full object-cover rounded-full">
+                        </div>
+
+                        <!-- Nama Murid -->
+                        <h6 class="font-bold text-[11px] text-[#1F271B] leading-tight group-hover:text-[#3D4F3A] transition uppercase line-clamp-2 my-auto">
+                            ${student.nama}
+                        </h6>
+                    </div>
+                `;
+                grid.innerHTML += card;
+            });
+        }
+
+        // Fitur Live Search
+        function filterStudents() {
+            const input = document.getElementById('searchInput').value.toLowerCase();
+            const filtered = students.filter(s => 
+                s.nama.toLowerCase().includes(input) || 
+                s.nomor.toString().includes(input)
+            );
+            renderStudents(filtered);
+        }
+
+        // Initialize Render
+        renderStudents(students);
+    </script>
+</body>
+</html>
